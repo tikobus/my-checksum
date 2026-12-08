@@ -1,0 +1,8 @@
+{
+    "require": {
+        "php": ">=8.1",
+        "workerman/workerman": "^5.2",
+        "workerman/mysql": "^1.0.9",
+        "workerman/redis": "^2.1"
+    }
+}

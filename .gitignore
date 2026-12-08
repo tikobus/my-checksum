@@ -1,0 +1,4 @@
+/vendor/
+/workerman.log
+*.pid
+/run/
